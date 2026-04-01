@@ -1,0 +1,51 @@
+# Notifications
+
+## Setup
+
+Enable notification polling:
+
+```elisp
+(setq shipit-notifications-enabled t)
+(setq shipit-notifications-visual-indicator 'modeline)
+(setq shipit-notifications-poll-frequency 300) ; seconds
+```
+
+The modeline shows notification count (e.g., `@2 🔔 15` means 2 mentions, 15 total).
+
+## Notification Buffer
+
+Open with `M-x shipit-notifications` or from the main menu (`C-c S` then `N`).
+
+Each notification shows:
+- Source icon (GitHub/GitLab/Jira/RSS)
+- Type icon (PR/issue/discussion) with draft/merged/closed state
+- Repo, number, title, reason, timestamp
+
+Expand a notification (`TAB`) to see:
+- PR details (author, status, branch, labels, description)
+- Activity section with recent events that triggered the notification
+
+## PR Enrichment
+
+PR notifications are enriched with a single GraphQL query that fetches `isDraft`, `state`, and `author` for all PR notifications at once. This gives correct type icons (green for open, grey for draft, purple for merged, red for closed) without expanding each notification.
+
+## Alert Backends
+
+Desktop alerts for specific notification reasons:
+
+```elisp
+(setq shipit-notification-alert-backend 'dbus)  ; or 'message, 'alert
+(setq shipit-notification-alert-reasons '("mention" "review_requested"))
+```
+
+## RSS Feeds
+
+Monitor external feeds alongside GitHub notifications:
+
+```elisp
+(setq shipit-rss-feeds
+      '((:url "https://status.claude.com/history.rss"
+         :name "Claude Status")))
+```
+
+RSS entries appear in the notification buffer with their own source icon.

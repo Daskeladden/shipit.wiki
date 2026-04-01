@@ -1,0 +1,98 @@
+# Keybindings
+
+## PR Buffer
+
+| Key | Action |
+|-----|--------|
+| `TAB` | Expand/collapse section |
+| `S-TAB` | Cycle section visibility |
+| `RET` | Open file at point |
+| `SPC` | Context action (dwim) |
+| `M-;` | Context action (dwim) |
+| `n` / `p` | Next/previous section |
+| `g` / `r` | Refresh buffer |
+| `q` | Quit |
+| `Q` | Quit and kill buffer |
+| `c` | Add comment |
+| `a` | Approve PR or apply suggestion |
+| `R` | Request changes |
+| `e` | Ediff file at point |
+| `s` | Select different PR |
+| `f` | Filter files |
+| `m` | Toggle file viewed state |
+| `M` | Mark/unmark all files viewed |
+| `+` | Load more files |
+| `L` | Toggle timestamp format |
+| `M-w` | Copy URL or region |
+| `?` | Help |
+
+## Notifications Buffer
+
+| Key | Action |
+|-----|--------|
+| `TAB` | Expand/collapse notification |
+| `RET` | Open PR/issue directly |
+| `M-;` | Action menu |
+| `n` / `p` | Next/previous notification |
+| `m` | Mark as read |
+| `M` | Mark all as read |
+| `f` | Filter |
+| `g` | Refresh |
+| `L` | Toggle timestamp format |
+| `M-w` | Copy URL |
+| `q` | Quit |
+
+## Issue Buffer
+
+| Key | Action |
+|-----|--------|
+| `RET` | Context action |
+| `M-;` | Context action (dwim) |
+| `g` / `r` | Refresh |
+| `o` | Open in browser |
+| `L` | Toggle timestamp format |
+| `M-w` | Copy URL |
+| `q` | Quit |
+| `Q` | Quit and kill buffer |
+
+## Actions Run Buffer
+
+| Key | Action |
+|-----|--------|
+| `TAB` | Expand/collapse steps |
+| `RET` | Context action |
+| `M-;` | Navigation menu |
+| `L` | Timestamps menu |
+| `b` | Open in browser |
+| `S` | Save raw log |
+| `W` | Open workflows list |
+| `M-w` | Copy URL |
+| `g` | Refresh |
+| `q` | Quit |
+
+## Workflows List Buffer
+
+| Key | Action |
+|-----|--------|
+| `TAB` | Expand/collapse section |
+| `RET` | Context action |
+| `M-;` | Context action (dwim) |
+| `L` | Timestamps menu |
+| `b` | Open in browser |
+| `f` | Filter menu |
+| `+` | Fetch more |
+| `M-w` | Copy URL |
+| `g` | Refresh |
+| `q` | Quit |
+
+## Files Filter (`f` in PR buffer)
+
+| Key | Action |
+|-----|--------|
+| `f` | Filter by filename |
+| `c` | Files with comments |
+| `o` | Files I own (CODEOWNERS) |
+| `v` | Viewed files |
+| `u` | Unviewed files |
+| `x` | Clear filter |
+| `q` | Quit |

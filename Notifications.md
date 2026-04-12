@@ -23,7 +23,15 @@ Each notification shows:
 
 Expand a notification (`TAB`) to see:
 - PR details (author, status, branch, labels, description)
-- Activity section with recent events that triggered the notification
+- Activity section with recent events that triggered the notification (PRs and issues)
+
+Issue notifications now show timeline activity (comments, label changes, state changes) just like PR notifications. The activity fetch jumps to the last timeline page via the Link header for fast loading on busy issues.
+
+## Thread Subscriptions
+
+Press `w` on a notification to open the subscription transient. Press `t` to subscribe or unsubscribe from the specific PR, issue, or discussion thread. This uses the GitHub GraphQL Subscribable interface.
+
+Watch a repo at "Participating" level and selectively subscribe to threads you care about, instead of getting notifications for all activity.
 
 ## PR Enrichment
 

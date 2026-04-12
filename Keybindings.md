@@ -46,14 +46,41 @@
 
 | Key | Action |
 |-----|--------|
-| `RET` | Context action |
+| `RET` | Context action (open link, load more, etc.) |
 | `M-;` | Context action (dwim) |
+| `f` | Filter comments (author, date, text, reactions, bots) |
+| `l` | Jump to Load more and open transient menu |
+| `w` | Manage repo/thread subscriptions |
+| `R` | Toggle load direction (recent-first / oldest-first) |
+| `n` / `p` | Next/previous section |
 | `g` / `r` | Refresh |
 | `o` | Open in browser |
 | `L` | Toggle timestamp format |
 | `M-w` | Copy URL |
 | `q` | Quit |
 | `Q` | Quit and kill buffer |
+
+### Load More Transient (`l` or `RET` on Load more)
+
+| Key | Action |
+|-----|--------|
+| `RET` | Load next batch |
+| `a` | Load all comments |
+| `n` | Load N comments (prompt) |
+| `r` | Toggle direction (recent-first / oldest-first) |
+
+### Comment Filter Transient (`f`)
+
+| Key | Action |
+|-----|--------|
+| `a` | Filter by author |
+| `d` | Since date (last N days) |
+| `s` | Search text |
+| `b` | Hide/show bot comments |
+| `r` | Min total reactions |
+| `+` | Min positive reactions |
+| `-` | Min negative reactions |
+| `c` | Clear all filters |
 
 ## Actions Run Buffer
 

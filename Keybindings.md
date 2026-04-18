@@ -123,3 +123,60 @@
 | `u` | Unviewed files |
 | `x` | Clear filter |
 | `q` | Quit |
+
+## PR Linked Issue Section
+
+The Issue section on a PR buffer has its own DWIM transient (see [[Linked Issues]]):
+
+| Key | Action |
+|-----|--------|
+| `RET` / `SPC` / `M-;` | Open actions transient (heading or body) |
+| RET on `Status:` line | Short-circuit to transition picker |
+
+### Linked Issue transient
+
+| Key | Action |
+|-----|--------|
+| `l` | Link to issue… (dynamic Jira search) |
+| `c` | Clear manual override |
+| `o` | Open issue buffer |
+| `b` | Browse externally |
+| `y` | Copy URL |
+| `t` | Transition status… |
+| `n` | New issue & link (opens rich create buffer) |
+| `g` | Refresh details |
+
+## Atlassian Dashboard
+
+See [[Atlassian Dashboard]] for the full cheat sheet. Quick keys:
+
+| Key | Action |
+|-----|--------|
+| `TAB` | Expand/collapse section |
+| `RET` | Open issue / configure board ID |
+| `M-;` | Actions menu (board, create-issue, refresh) |
+| `f` | Filter transient (Issues section only) |
+| `l` | Load more (Issues section only) |
+| `o` | Open in browser |
+| `g` | Refresh |
+| `q` | Quit |
+
+### Filter transient (`f` on Issues section)
+
+| Key | Filter |
+|-----|--------|
+| `a` | Assignee (dynamic completion) |
+| `r` | Reporter (dynamic completion) |
+| `y` | Issue Type |
+| `s` | Status (dynamic completion) |
+| `p` | Priority |
+| `R` | Resolution |
+| `m` | Component (dynamic completion) |
+| `t` | Text search |
+| `c` | Comment contains |
+| `h` | Has any comment |
+| `u` / `U` | Updated since / before |
+| `n` / `N` | Created since / before |
+| `S` | Sort order |
+| `RET` | Apply |
+| `C` | Clear filter |

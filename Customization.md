@@ -68,3 +68,58 @@ In the Actions buffer, timestamp gap coloring highlights slow steps. Configure t
 ```
 
 Toggle via `L` then `c` in the Actions buffer or Checks section.
+
+
+## Diff Hunk Rendering
+
+Turn on language syntax inside unified diff hunks (per-language tree-sitter / font-lock):
+
+```elisp
+(setq shipit-pr-fontify-hunks t)   ; default t
+(setq shipit-pr-refine-hunks t)    ; ediff-style intra-line refine; default t
+```
+
+Runtime toggles inside a PR buffer:
+
+| Key   | Action                         |
+|-------|--------------------------------|
+| `T f` | Toggle hunk fontification      |
+| `T r` | Toggle intra-line refinement   |
+
+The toggles re-lay the existing buffer in place — no API refetch.
+
+## Section Visibility Indicators
+
+Forward magit\'s `>` / `v` fold indicator preference to shipit sections:
+
+```elisp
+;; Default: no indicators (matches shipit's previous look)
+(setq shipit-section-visibility-indicators nil)
+
+;; Use magit's default (shows > / v in the left fringe)
+(setq shipit-section-visibility-indicators \'inherit)
+
+;; Explicit pair
+(setq shipit-section-visibility-indicators \'((t . magit-fringe-bitmap>)))
+```
+
+See `magit-section-visibility-indicators` for the full list of valid forms.
+
+## Code References
+
+See [[Code Refs]] for the full feature walkthrough.  Common options:
+
+```elisp
+;; Global mode — auto-enables in these major modes
+(setq shipit-code-refs-global-modes
+      \'(prog-mode text-mode conf-mode yaml-ts-mode yaml-mode))
+
+;; Insert format — symbol or format string
+(setq shipit-code-refs-insert-format "TODO(%k): %t")
+
+;; Disable auto-picker on PRJ-
+(setq shipit-code-refs-auto-picker nil)
+
+;; Broaden matching to any uppercase-prefix key
+(setq shipit-code-refs-restrict-to-project-keys nil)
+```

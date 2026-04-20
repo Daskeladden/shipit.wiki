@@ -6,8 +6,8 @@ Each PR buffer now shows an **Issue** section linking it to the tracker issue (J
 
 The branch name is scanned through the active issue backend's reference patterns. For Jira this means any `PROJ-NUMBER` prefix:
 
-- `ZIVID-12624-fix-crash` → `ZIVID-12624`
-- `feature/ZIVID-999-ui-refactor` → `ZIVID-999`
+- `PRJ-12624-fix-crash` → `PRJ-12624`
+- `feature/PRJ-999-ui-refactor` → `PRJ-999`
 - `main`, `wip/no-ticket` → no match
 
 For GitHub issue backends the same logic matches bare `#N` references in the branch name.
@@ -15,7 +15,7 @@ For GitHub issue backends the same logic matches bare `#N` references in the bra
 ## Display
 
 ```
-🔗 Issue:     ZIVID-12624 — Fix crash when reopening the client  [In Progress]
+🔗 Issue:     PRJ-12624 — Fix crash when reopening the client  [In Progress]
 ```
 
 Expand with `TAB` to reveal details:
@@ -28,7 +28,7 @@ Expand with `TAB` to reveal details:
    Assignee:    John Smith
    Created:     2026-04-14 09:21
    Updated:     2026-04-18 16:05
-   URL:         https://myorg.atlassian.net/browse/ZIVID-12624
+   URL:         https://myorg.atlassian.net/browse/PRJ-12624
    Description …   (collapsed sub-section)
 ```
 

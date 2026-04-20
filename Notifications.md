@@ -39,7 +39,7 @@ Press `w` on a notification to open the subscription transient. Press `t` to sub
 
 Watch a repo at "Participating" level and selectively subscribe to threads you care about, instead of getting notifications for all activity.
 
-Thread subscriptions only apply to GitHub-tracked issues (integer IDs). Jira-tracked issues (string keys like `ZIVID-12624`) elide the thread row — the repo-level subscription controls are still available.
+Thread subscriptions only apply to GitHub-tracked issues (integer IDs). Jira-tracked issues (string keys like `PRJ-12624`) elide the thread row — the repo-level subscription controls are still available.
 
 ## PR Enrichment
 

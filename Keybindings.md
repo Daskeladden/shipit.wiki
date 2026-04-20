@@ -6,7 +6,8 @@
 |-----|--------|
 | `TAB` | Expand/collapse section |
 | `S-TAB` | Cycle section visibility |
-| `RET` | Open file at point |
+| `RET` | Open file at point (worktree-aware; falls back to SHA blob) |
+| `C-RET` | Open file from working tree via `find-file` (LSP/xref work) |
 | `SPC` | Context action (dwim) |
 | `M-;` | Context action (dwim) |
 | `n` / `p` | Next/previous section |
@@ -22,6 +23,8 @@
 | `m` | Toggle file viewed state |
 | `M` | Mark/unmark all files viewed |
 | `+` | Load more files |
+| `T f` | Toggle diff-hunk fontification |
+| `T r` | Toggle intra-line diff refinement |
 | `L` | Toggle timestamp format |
 | `M-w` | Copy URL or region |
 | `?` | Help |
@@ -180,3 +183,20 @@ See [[Atlassian Dashboard]] for the full cheat sheet. Quick keys:
 | `S` | Sort order |
 | `RET` | Apply |
 | `C` | Clear filter |
+
+## Code References (in code buffers with `shipit-code-refs-mode`)
+
+| Key       | Action                                   |
+|-----------|------------------------------------------|
+| `RET`     | Open the issue in shipit (on a ref)      |
+| `C-u RET` | Show the code-refs action menu            |
+| `M-;`     | Show the code-refs action menu            |
+| `mouse-1` | Open the issue in shipit                 |
+
+When typing `PRJ-` inside a comment, the auto-picker opens a completion prompt; see [[Code Refs]] for the full action list and the insert-format placeholders.
+
+Manual insertion from anywhere in a comment:
+
+```
+M-x shipit-code-refs-insert-issue-key
+```

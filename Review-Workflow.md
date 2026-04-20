@@ -21,7 +21,10 @@ Expand **Files Changed** to see the file list. Each file shows:
 **Navigate files:**
 - `n`/`p` to move between files
 - `TAB` to expand a file and see the diff
+- `RET` opens the file (worktree if synced, otherwise SHA blob)
+- `C-RET` opens the file from the working tree via `find-file` — LSP/xref/flycheck attach normally; echo area warns when HEAD differs from the PR head SHA
 - `f` to filter (by name, comments, CODEOWNERS, viewed/unviewed)
+- `T f` / `T r` toggle diff-hunk language fontification / intra-line refinement in place
 
 **Mark progress:**
 - `m` on a file to toggle viewed state (syncs with GitHub)

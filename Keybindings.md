@@ -18,6 +18,8 @@
 | `a` | Approve PR or apply suggestion |
 | `R` | Request changes |
 | `e` | Ediff file at point |
+| `d` | Diff transient (plain / with comments / difftastic) |
+| `D` | Diff with inline comments (direct) |
 | `s` | Select different PR |
 | `f` | Filter files |
 | `m` | Toggle file viewed state |
@@ -34,16 +36,47 @@
 | Key | Action |
 |-----|--------|
 | `TAB` | Expand/collapse notification |
-| `RET` | Open PR/issue directly |
+| `RET` | Open PR/issue/workflow-run directly |
 | `M-;` | Action menu |
 | `n` / `p` | Next/previous notification |
-| `m` | Mark as read |
-| `M` | Mark all as read |
-| `f` | Filter |
-| `g` | Refresh |
+| `m` | Mark transient (see below) |
+| `f` | Filter transient (see below) |
+| `z` | Snooze transient (see below) |
+| `Z` | List snoozes / unsnooze |
+| `w` | Subscription transient |
+| `g` | Refresh (interactive `g` bypasses ETag cache) |
 | `L` | Toggle timestamp format |
 | `M-w` | Copy URL |
 | `q` | Quit |
+
+### Mark transient (`m`)
+
+| Key | Action |
+|-----|--------|
+| `m` | Mark notification at point as read |
+| `M` | Mark all as read (live strike-through preview) |
+| `N` | Mark all non-actionable as read |
+| `A` | Mark all actionable as read |
+| `a` | Add auto-mark rule prefilled from row at point |
+
+`N` / `A` operate on visible rows by default. `M` on the snoozed-group heading scopes to that group.
+
+### Filter transient (`f`)
+
+Three columns: **View** (group-by, sort), **Selector** (repo, scope), **Filter** (type, state, reason, Jira component). Selectors hold list-valued allow + deny — toggle to add to allow, `C-u` toggle to add to deny.
+
+### Snooze transient (`z`)
+
+| Key | Action |
+|-----|--------|
+| `1` / `4` / `8` | Snooze 1h / 4h / 8h |
+| `d` | Snooze 1 day |
+| `c` | Custom duration (prompt) |
+| `p` | Permanent (ignore until manually unsnoozed) |
+| `l` | List snoozes |
+| `C` | Clear all snoozes |
+
+Prefix arg before `z` sets hours; fractions allowed (`C-u 0.5 z` for 30 minutes).
 
 ## Issue Buffer
 
@@ -53,6 +86,7 @@
 | `M-;` | Context action (dwim) |
 | `f` | Filter comments (author, date, text, reactions, bots) |
 | `l` | Jump to Load more and open transient menu |
+| `b` | Branch creation transient (Jira issues) |
 | `w` | Manage repo/thread subscriptions |
 | `R` | Toggle load direction (recent-first / oldest-first) |
 | `n` / `p` | Next/previous section |

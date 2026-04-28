@@ -8,8 +8,8 @@ Open an issue from a notification (`RET`), from a PR reference (`RET` on `#123`)
 
 The issue buffer shows:
 - Header (title, state, number)
-- Metadata (author, labels, assignees, milestone, subscription status)
-- Description with markdown rendering
+- Metadata (author, labels, assignees, milestone, subscription status, components for Jira)
+- Description with markdown rendering — headings nest as collapsible magit sections
 - Pinned comment (if one exists)
 - Activity changelog
 - Comments (paginated for large issues)
@@ -79,3 +79,20 @@ Press `c` in the filter transient to clear all filters.
 ## Subscriptions
 
 Press `w` to manage the repo subscription. If viewing a specific issue, press `t` to subscribe or unsubscribe from that issue's thread notifications.
+
+## Branch Creation (Jira issues)
+
+Press `b` to open a transient that creates a git branch named from the issue. The branch lands in the configured repo dir, off a configurable base ref. The working tree is left alone — run `git checkout NAME` yourself when you're ready.
+
+```elisp
+;; Default branch name template; %k = issue key, %t = slugged title, %u = full URL
+(setq shipit-issue-branch-template "%k-%t")
+
+;; Truncate long branch names
+(setq shipit-issue-branch-max-length 80)
+
+;; Optional default base ref (e.g. "origin/main"); nil = HEAD
+(setq shipit-issue-branch-default-base nil)
+```
+
+The transient also offers per-buffer overrides for the template, repo dir, and base ref.

@@ -52,5 +52,9 @@ Expand **Files Changed** to see the file list. Each file shows:
 ## 6. Other Actions
 
 - `e` on a file — open ediff comparison
+- `d` on a file — diff transient (plain / with inline comments / difftastic)
+- `D` on a file — diff with inline comments (direct)
 - `M-;` on labels/assignees — modify them
 - `o` or `M-;` on the PR header — open in browser
+
+The difftastic option in the `d` transient only shows when [difftastic](https://github.com/pkryger/difftastic.el) is installed. Difftastic gets the file via `git show` to temp files and prompts to fetch missing PR SHAs.

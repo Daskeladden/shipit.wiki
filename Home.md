@@ -15,3 +15,4 @@ Code review in Emacs — tips, configuration, and workflows.
 - [[Review Workflow]] — doing a full code review
 - [[GitHub Actions]] — workflow runs, logs, gap coloring
 - [[Customization]] — icons, avatars, timestamps, faces
+- [[Extending shipit]]: hook points for other packages, with examples

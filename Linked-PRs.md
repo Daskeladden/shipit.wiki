@@ -8,8 +8,8 @@ When an issue buffer opens, shipit asks the PR backend for PRs whose title or bo
 
 ```
 🔀 Linked PRs (2)
-   ⇶ zivid/zivid-sdk#915  CI: Upload compute device test results   merged
-   ⇶ zivid/zivid-sdk#913  Add TODOS                                merged
+   ⇶ acme/coffee#915  CI: Upload the test results of the grinder   merged
+   ⇶ acme/coffee#913  Add the coffee menu                          merged
 ```
 
 Each entry is a collapsible magit-section. Expand with `TAB` to reveal basic PR metadata; `RET` opens the PR buffer.

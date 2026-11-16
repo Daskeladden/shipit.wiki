@@ -69,6 +69,20 @@ The search uses the same entry and the same login as the notifications. If the o
 
 Each row shows the title of a page and the name of its space. Next to the row is the time of the last change of the page. The best match comes first.
 
+### Columns with marginalia
+
+With `marginalia-mode` on, each row shows only the title of the page. Three columns next to it show:
+
+- the name of the space, cut at 25 characters
+- the user who made the last change
+- the time of that change, as `shipit-timestamp-format` says
+
+`marginalia-cycle` (often bound to `M-A`) adds the text around the words found, before these three columns. The text is cut to the room that the widest row leaves in the window. A second `marginalia-cycle` turns the columns off. The rows then show the space again from the next search on.
+
+shipit sets the annotators for the category `shipit-confluence-page` each time it loads. To use another order, set the entry of `marginalia-annotators` after shipit is loaded.
+
+The row no longer holds the space. So if two pages in two spaces have the same title, the second row ends with the id of its page.
+
 With `consult`, there is one prompt, and its rows follow your typing. Without `consult`, there are two prompts. First you type the words, then you choose one of the pages that Confluence found for them.
 
 The words go to the search of Confluence as you typed them. So `"coffee menu"` in double quotes finds the phrase.

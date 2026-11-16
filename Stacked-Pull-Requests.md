@@ -94,7 +94,7 @@ A typical case: the pull request of the lowest layer was squash-merged into `mai
 
 ## Merge the stack
 
-Merge from the pull request buffer with `M-m`. On GitHub, shipit merges through the asynchronous merge API of GitHub. For a pull request in a stack, the question names the open pull requests below it, because GitHub merges them too. Then shipit says whether the merge went through, went into the merge queue, or failed, with the reason that GitHub gives. After a merge, GitHub rebases the layers above.
+Merge from the pull request buffer with `M-m`. On GitHub, shipit merges through the asynchronous merge API of GitHub. For a pull request in a stack, the question names the open pull requests below it, because GitHub merges them too. GitHub merges no draft, so the question also names the drafts below it. If you answer yes, shipit marks them ready for review first. Then shipit says whether the merge went through, went into the merge queue, or failed, with the reason that GitHub gives. After a merge, GitHub rebases the layers above.
 
 ## The stack in a pull request buffer
 

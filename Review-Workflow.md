@@ -70,6 +70,8 @@ A worktree is a second checkout of the repository at the head of the pull reques
 
 If your clone is at the head of the pull request, `C-RET` does not ask. It opens the file of your clone.
 
+shipit makes its worktrees in the folder that `shipit-worktree-directory` names, `.worktrees/` in the clone by default. It adds that folder to the exclude file of the clone, `.git/info/exclude`. So `git status` in the clone shows no change, and the `.gitignore` of the repository stays as it is.
+
 shipit also uses a worktree that you made yourself. That worktree must have the head branch of the pull request checked out, or be at its head commit. If your worktree is not at the head, `C-RET` asks where to open the file from: your worktree, or a new review worktree. The Worktree section names the worktree in use, and says whether it is yours or made by shipit.
 
 If the worktree is not at the head of the pull request, `RET` asks how to open the file: from the worktree, or read-only at the head of the pull request. For a worktree that shipit made, `RET` also offers to sync the worktree first.
@@ -158,7 +160,7 @@ On GitHub, shipit sends the merge through the asynchronous merge API. It asks Gi
 
 If GitHub gives no result after 60 seconds, shipit says so. Then press `g` to see how the merge went.
 
-shipit sends the head commit that the page shows. If the branch got new commits that the page does not show, GitHub does not merge.
+shipit sends the head commit that the page shows. If the branch got new commits that the page does not show, GitHub does not merge. shipit then gives the reason of GitHub: "API error: HTTP 400: Pull request head branch was modified.". Press `g` to show the new commits, and merge again.
 
 If the pull request is a draft, `M-m` asks whether to mark it ready for review and merge it.
 

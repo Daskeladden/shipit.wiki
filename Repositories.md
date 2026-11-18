@@ -16,6 +16,20 @@ The page has these sections:
 
 If issues or discussions are off in shipit, the page does not show their section. Languages, Pull Requests, Issues and Discussions start folded.
 
+### The Lists
+
+The header and the README show first. The lists of pull requests, issues and discussions load at the same time in the background, and each list shows when it arrives. Until then, its heading says `(loading…)`.
+
+The first page of a list has 100 open items, 5 closed items or 25 discussions. The pull requests and the issues show the newest first, and `+` adds the next older ones below them. The discussions show the one with the latest activity first, as on GitHub. Each heading gives the total that the forge counts, for example:
+
+```
+🔁 Pull Requests (1234 open)
+  Open (100 of 1234)
+  Closed (5 of 40210)
+```
+
+If a list fails to load, its heading says why, for example `Open (failed: HTTP 502)`. A list without items has no heading. GitLab gives no total for a list of more than 10000 items, so then the heading shows only the count of the items on the page.
+
 ### The Type Line and the Stars
 
 The Type line says that the repository is private or internal, a fork or archived. On a repository that you administer, the line also says that the repository is public. If there is nothing to say, the page has no Type line.
@@ -38,7 +52,7 @@ A video in the README gets a Play button, as in the other buffers of shipit. A v
 |-----|--------|
 | `RET` | Open the pull request, the issue, the discussion or the link at point. On the Watching line, open the subscription menu. Elsewhere, fold or unfold the section. |
 | `SPC` / `M-;` | Do the same as `RET` |
-| `+` | Load more pull requests or issues in the section at point. A prefix argument sets how many. |
+| `+` | Load the next page of the pull requests or the issues at point. With a prefix argument N, load the list again with N more items. |
 | `f` | Filter the section at point: by title, or only the items that you wrote. `x` in the menu clears the filter. |
 | `w` | Open the subscription menu: watching, participating or ignoring. If the forge can star, `s` there stars or unstars the repository. |
 | `o` | Open the repository in the browser |
